@@ -187,9 +187,12 @@ export function App() {
 
           <header className="home-game-header">
             <div className="home-game-kicker">20문제 세계 탐험</div>
-            <h1 className="home-game-title">
-              <span className="title-top">나로서의</span>
-              <span className="title-bottom">퀴즈랜드</span>
+            <h1 className="home-logo-wrap">
+              <img
+                src="/logo.png"
+                alt="로서의 퀴즈랜드"
+                className="home-logo-img"
+              />
             </h1>
           </header>
 

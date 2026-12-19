@@ -93,32 +93,19 @@ body {
   margin-bottom: 12px;
 }
 
-.home-game-title {
+.home-logo-wrap {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
   align-items: center;
-  line-height: 1.05;
+  margin: 0;
 }
 
-.home-game-title .title-top {
-  font-size: 2.3rem;
-  font-weight: 900;
-  color: #ffd426;
-  text-shadow:
-    0 4px 0 #9a3412,
-    0 8px 18px rgba(0, 0, 0, 0.22);
-  letter-spacing: -0.02em;
-}
-
-.home-game-title .title-bottom {
-  font-size: 3.1rem;
-  font-weight: 900;
-  color: #ffffff;
-  text-shadow:
-    0 4px 0 #095d32,
-    0 10px 22px rgba(0, 0, 0, 0.25);
-  letter-spacing: -0.03em;
-  margin-top: 2px;
+.home-logo-img {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.22));
 }
 
 .home-game-buttons {
