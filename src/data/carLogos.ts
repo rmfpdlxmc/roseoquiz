@@ -168,25 +168,21 @@ export function getCarLogoUrl(slug: string): string {
   return `https://cdn.jsdelivr.net/gh/filippofilip95/car-logos-dataset@v2.8.0/logos/optimized/${slug}.png`;
 }
 
-// Tier 1: 아주 잘 아는 브랜드 (29개)
+// Tier 1: 아주 잘 아는 브랜드 (37개)
 export const FAMILIAR_CAR_IDS = new Set<string>([
   'hyundai', 'kia', 'genesis', 'toyota', 'honda', 'nissan', 'mazda', 'lexus',
   'mercedes-benz', 'bmw', 'audi', 'volkswagen', 'porsche', 'ford', 'chevrolet',
   'tesla', 'jeep', 'cadillac', 'ferrari', 'lamborghini', 'maserati', 'renault',
   'peugeot', 'volvo', 'bentley', 'rolls-royce', 'jaguar', 'land-rover', 'mini',
+  'aston-martin', 'mclaren', 'bugatti', 'fiat', 'citroen', 'subaru', 'mitsubishi',
+  'suzuki',
 ]);
 
-// Tier 2: 들어봤거나 알 수도 있는 브랜드 (77개)
+// Tier 2: 들어봤거나 알 수도 있는 브랜드 (40개)
 export const MEDIUM_CAR_IDS = new Set<string>([
-  'ssangyong', 'daewoo', 'subaru', 'infiniti', 'acura', 'mitsubishi', 'suzuki',
-  'isuzu', 'mercedes-amg', 'opel', 'maybach', 'smart', 'gmc', 'buick', 'chrysler',
-  'dodge', 'ram', 'lincoln', 'rivian', 'lucid', 'hummer', 'alfa-romeo', 'fiat',
-  'pagani', 'abarth', 'citroen', 'bugatti', 'alpine', 'aston-martin', 'mclaren',
-  'lotus', 'mg', 'polestar', 'koenigsegg', 'saab', 'scania', 'skoda', 'seat',
-  'cupra', 'dacia', 'byd', 'nio', 'xpeng', 'geely', 'chery', 'vinfast', 'tata',
-  'rimac', 'datsun', 'scion', 'alpina', 'brabus', 'mansory', 'ruf', 'pontiac',
-  'oldsmobile', 'mercury', 'plymouth', 'fisker', 'karma', 'hennessey', 'lancia',
-  'pininfarina', 'italdesign', 'de-tomaso', 'iveco', 'ds', 'vauxhall', 'morgan',
-  'caterham', 'tvr', 'rover', 'triumph', 'austin', 'lada', 'spyker', 'ktm',
-  'zenvo', 'hongqi', 'lynk-and-co', 'zeekr', 'proton', 'mahindra', 'holden',
+  'ssangyong', 'daewoo', 'infiniti', 'acura', 'isuzu', 'mercedes-amg', 'opel',
+  'maybach', 'smart', 'gmc', 'buick', 'chrysler', 'dodge', 'ram', 'lincoln',
+  'rivian', 'lucid', 'hummer', 'alfa-romeo', 'abarth', 'alpine', 'lotus', 'mg',
+  'polestar', 'koenigsegg', 'saab', 'scania', 'skoda', 'seat', 'dacia', 'byd',
+  'nio', 'xpeng', 'geely', 'vinfast', 'tata', 'pontiac', 'datsun', 'man', 'iveco',
 ]);

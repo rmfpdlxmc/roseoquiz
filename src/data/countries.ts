@@ -197,23 +197,19 @@ export function getFlagUrl(code: string): string {
   return `https://flagcdn.com/w640/${code}.png`;
 }
 
-// Tier 1: 아주 잘 아는 국가 (29개국)
+// Tier 1: 아주 잘 아는 국가 (40개국)
 export const FAMILIAR_COUNTRY_CODES = new Set<string>([
   'kr', 'jp', 'us', 'cn', 'gb', 'fr', 'de', 'it', 'es', 'ca',
   'au', 'br', 'ru', 'in', 'mx', 'th', 'vn', 'ph', 'id', 'tr',
-  'eg', 'ar', 'se', 'ch', 'nl', 'pt', 'gr', 'kp', 'tw',
+  'eg', 'ar', 'se', 'ch', 'nl', 'pt', 'gr', 'kp', 'tw', 'no',
+  'dk', 'fi', 'be', 'at', 'ie', 'nz', 'sa', 'ae', 'il', 'pl',
 ]);
 
-// Tier 2: 들어봤거나 알 수도 있는 국가 (89개국)
+// Tier 2: 들어봤거나 알 수도 있는 국가 (42개국)
 export const MEDIUM_COUNTRY_CODES = new Set<string>([
   'mn', 'pk', 'bd', 'np', 'lk', 'my', 'kh', 'la', 'mm', 'kz',
-  'uz', 'sa', 'ae', 'qa', 'il', 'ir', 'iq', 'ie', 'be', 'at',
-  'no', 'dk', 'fi', 'is', 'pl', 'cz', 'hu', 'ro', 'bg', 'hr',
+  'uz', 'qa', 'ir', 'iq', 'is', 'cz', 'hu', 'ro', 'bg', 'hr',
   'ua', 'cu', 'jm', 'co', 'pe', 'cl', 've', 'uy', 'ma', 'ng',
-  'ke', 'et', 'za', 'nz', 'lu', 'sk', 'rs', 'cy', 'jo',
-  'ge', 'af', 'sy', 'lb', 'ps', 'ye', 'am', 'az', 'bn', 'tl',
-  'ee', 'lv', 'lt', 'by', 'md', 'al', 'ba', 'mk', 'me', 'si',
-  'do', 'cr', 'pa', 'gt', 'hn', 'ht', 'bs', 'ec', 'py', 'bo',
-  'ly', 'sd', 'dz', 'tn', 'gh', 'sn', 'ci', 'cm', 'tz', 'mg',
-  'fj', 'pg',
+  'ke', 'et', 'za', 'lu', 'sk', 'rs', 'cy', 'jo', 'ee', 'lv',
+  'lt', 'si', 'pa', 'cr', 'ec', 'fj',
 ]);

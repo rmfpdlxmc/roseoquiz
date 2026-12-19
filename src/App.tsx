@@ -98,10 +98,10 @@ function buildTieredQuiz<T>(
     (item) => !tier1Set.has(getId(item)) && !tier2Set.has(getId(item))
   );
 
-  // 아주 잘 아는 문제 2~3개 + 알 수도 있는 문제 14개 + 모를 수도 있는 문제 나머지(3~4개)
-  const tier1Count = 2 + Math.floor(Math.random() * 2); // 2 or 3
-  const tier2Count = 14;
-  const tier3Count = TOTAL_QUESTIONS - tier1Count - tier2Count; // 3 or 4
+  // 잘 아는 문제 8~9개 + 알 수도 있는 문제 9개 + 어려운 보너스 문제 2~3개
+  const tier1Count = 8 + Math.floor(Math.random() * 2); // 8 or 9
+  const tier2Count = 9;
+  const tier3Count = TOTAL_QUESTIONS - tier1Count - tier2Count; // 2 or 3
 
   const selected = [
     ...pickNonRepeatingItems(tier1Pool, tier1Count, `${storagePrefix}_t1`, getId),
